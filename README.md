@@ -362,6 +362,7 @@ Models that agents call as tools to see: segmentation, pose, depth, grasps and t
 - **[Awesome Robot Use Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent)** — Papers, projects, demos and benchmarks for robot-use agents (MIT).
 - **[Awesome Robot Use Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent)** — A second list on the same topic.
 - **[Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)** — Uses of GPT-6 Astra in embodied AI and robotics.
+- **[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)** — English and Chinese guide to robotics models, datasets, simulators and benchmarks, with links to their original sources (CC0 list data).
 - **[Awesome Multimodal Embodied Agent](https://github.com/showlab/Awesome-Multimodal-Embodied-Agent)** — The paper list behind Show Lab's survey (CC0).
 
 ---
